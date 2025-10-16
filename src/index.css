@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.menu.menu-horizontal li a.active {
+	text-decoration: underline;
+}
